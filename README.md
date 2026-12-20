@@ -3,8 +3,7 @@ If you like this project, learn something or you are using it in your applicatio
 
 # Practical ASP.NET Core
 
-Welcome to the Git repo that is associated with the book
-**[Practical ASP.NET Core](https://github.com/H-Amini/PracticalASP.NETCore/raw/master/PracticalASPNETCore.pdf)**.
+Welcome to the Git repository for the code samples from **Practical ASP.NET Core**.
 
 Repository contact: [Hossein Amini on LinkedIn](https://www.linkedin.com/in/hossein-amini76/).
 
@@ -12,12 +11,7 @@ This book details how to use
 [ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-3.1) (ASP.NET Core)
 to develop web application in [.NET Core](https://www.microsoft.com/net) applications.
 
-This Git repo contains all the code in the book, plus an
-[free pdf book](https://github.com/H-Amini/PracticalASP.NETCore/raw/master/PracticalASPNETCore.pdf)
-that I wrote, in persian.
+[Download the Practical ASP.NET Core PDF (Persian)](https://raw.githubusercontent.com/H-Amini/PracticalASP.NETCore/refs/heads/master/PracticalASPNETCore.pdf)
 
-| Practical ASP.NET Core |
-| ------------|
-| [![](img/PracticalASPNETCore.png)](https://github.com/H-Amini/PracticalASP.NETCore/raw/master/PracticalASPNETCore.pdf) | [![](img/PracticalASPNETCore.png)](https://aka.ms/dockerlifecycleebook) | [![](img/aspnetcover.png)](https://github.com/H-Amini/PracticalASP.NETCore/raw/master/PracticalASPNETCore.pdf) |
-| <sup> <a href='https://github.com/H-Amini/PracticalASP.NETCore/raw/master/PracticalASPNETCore.pdf'>**Download .PDF**</a> </sup>  
+[![Practical ASP.NET Core cover](img/PracticalASPNETCore.png)](https://raw.githubusercontent.com/H-Amini/PracticalASP.NETCore/refs/heads/master/PracticalASPNETCore.pdf)
 
