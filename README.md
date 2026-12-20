@@ -4,8 +4,10 @@ If you like this project, learn something or you are using it in your applicatio
 # Practical ASP.NET Core
 
 Welcome to the Git repo that is associated with the book
-**[Practical ASP.NET Core](https://github.com/H-Amini/PracticalASP.NETCore/raw/master/PracticalASPNETCore.pdf)**
-published by [LinkedIn](https://www.linkedin.com/posts/alibayatgh_practical-aspnet-core-book-in-farsi-activity-6628561080027230209-jK8H).
+**[Practical ASP.NET Core](https://github.com/H-Amini/PracticalASP.NETCore/raw/master/PracticalASPNETCore.pdf)**.
+
+Repository contact: [Hossein Amini on LinkedIn](https://www.linkedin.com/in/hossein-amini76/).
+
 This book details how to use 
 [ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-3.1) (ASP.NET Core)
 to develop web application in [.NET Core](https://www.microsoft.com/net) applications.
